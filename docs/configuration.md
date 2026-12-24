@@ -36,7 +36,8 @@ This device uses English skills, and its user speaks Spanish:
 }
 ```
 
-The listener accepts a language from a speech detector only when `lang` or `secondary_langs` holds it.
+The listener accepts a language from a speech detector only when `lang` or `secondary_langs` holds a tag of that language.
+It compares only the first part of the tag, for example `es`.
 `verify_lang` makes the plugin detect the language of the text.
 `translate_secondary_langs` makes it translate the Spanish commands.
 Without that key, a secondary language is native and stays as it is.
@@ -105,8 +106,9 @@ The dialog transformer has no options.
 
 ## Keys of the transformer service
 
-`ovos-plugin-manager` loads and orders the transformers.
-It reads these keys in the `utterance_transformers` and `dialog_transformers` sections:
+`ovos-plugin-manager` loads and orders the transformers in the prerelease versions of `ovos-core` and `ovos-audio`.
+In their stable versions, `order` has no effect, and the transformer with the higher priority number runs first.
+The service reads these keys in the `utterance_transformers` and `dialog_transformers` sections:
 
 - `"active": false` in a plugin block stops the load of that transformer.
 - `order` is a list of plugin names.
@@ -142,8 +144,13 @@ The utterance transformer creates a detection plugin and a translation plugin wh
 It does this [also when `verify_lang` is off](https://github.com/OpenVoiceOS/ovos-bidirectional-translation-plugin/issues/31).
 The dialog transformer creates a translation plugin only.
 
-When a transformer does not load, the log shows `Failed to load utterance transformer plugin` or
+When an installed transformer raises an error at load, the log shows `Failed to load utterance transformer plugin` or
 `Failed to load dialog transformer plugin`, with the plugin name.
+
+The plugin package can be missing from the environment of a service, for example `ovos-audio`.
+A prerelease version of `ovos-core` or `ovos-audio` then logs a warning.
+The warning holds the plugin name, the section name and the words `is not installed`.
+A stable version does not report a missing package.
 
 ---
 [Home](index.md) · [Next →](utterances.md)
