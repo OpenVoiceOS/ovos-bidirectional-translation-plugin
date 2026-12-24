@@ -15,7 +15,7 @@ One translates a command into the primary language, and one translates the reply
 | `test/test_plugin.py` | Each entry point loads its class, and each transformer translates |
 | `test/test_lang_matching.py` | Language tag matching and the native languages |
 | `docs/` | User pages. `check_examples.py` compares their tables with the code |
-| `.github/workflows/` | Callers of the `OpenVoiceOS/gh-automations` workflows |
+| `.github/workflows/` | Callers of the `OpenVoiceOS/gh-automations` workflows, and `conventional-label.yml`, which runs its own job |
 
 ## Setup, tests and lint
 

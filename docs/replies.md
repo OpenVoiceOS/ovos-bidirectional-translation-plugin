@@ -66,7 +66,8 @@ The plugin holds it in memory, so a restart of `ovos-audio` removes it.
   [get the wrong language for a translated reply](https://github.com/OpenVoiceOS/ovos-audio/issues/284).
 - The skills in `dialog_transformers.blacklisted_skills` are not translated.
   By default, the list holds the joke skill.
-- When the translation plugin raises an error, the log shows `transform exception` and the reply stays as it is.
+- When the translation plugin raises an error, the reply stays as it is, and the log shows the error.
+  A prerelease version of `ovos-audio` adds the words `transform exception`.
 
 ---
 [← Prev](utterances.md) · [Home](index.md)
