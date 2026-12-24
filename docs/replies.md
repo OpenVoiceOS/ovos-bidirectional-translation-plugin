@@ -28,8 +28,8 @@ The dialog transformer listens on the messagebus for two messages:
 
 | Message | `data` | Effect |
 |---|---|---|
-| `ovos.language.output.force` | `lang` | Translate the replies of this session into `lang` until a reset. |
-| `ovos.language.output.reset` | none | Remove the forced language of this session. |
+| `ovos.language.output.force` | `lang` | Translate the replies of the session into `lang` until a reset. |
+| `ovos.language.output.reset` | none | Remove the forced language of the session. |
 
 This message forces German replies for the local device:
 
