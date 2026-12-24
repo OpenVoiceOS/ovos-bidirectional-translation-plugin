@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.6a2](https://github.com/OpenVoiceOS/ovos-bidirectional-translation-plugin/tree/0.1.6a2) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-bidirectional-translation-plugin/compare/0.1.6a1...0.1.6a2)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#33](https://github.com/OpenVoiceOS/ovos-bidirectional-translation-plugin/pull/33) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.6a1](https://github.com/OpenVoiceOS/ovos-bidirectional-translation-plugin/tree/0.1.6a1) (2026-11-27)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-bidirectional-translation-plugin/compare/0.1.5a1...0.1.6a1)
